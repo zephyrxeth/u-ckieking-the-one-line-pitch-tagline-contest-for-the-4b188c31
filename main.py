@@ -1,0 +1,2 @@
+import os; d = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"); os.makedirs(d, exist_ok=True); s = "It reads the bounty, ships the fix, and collects—my agent treats make.fun like a vending machine."; print(s); open(os.path.join(d, "entry.txt"), "w").write(s)
+# end
